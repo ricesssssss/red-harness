@@ -534,9 +534,15 @@ html[data-liverpool-theme] [data-pilot-brand-mark='hero']::after {
   background: var(--liverpool-brand-icon) center / contain no-repeat;
 }
 html[data-liverpool-theme] [data-pilot-hero-title] {
-  color: var(--dsw-alias-label-primary);
+  /* Component-level accent (Catppuccin-dsh-theme technique): the empty-state
+   * headline carries the Liverpool red gradient instead of a flat label. */
+  background: linear-gradient(110deg, #c8102e 0%, #e0405a 52%, #a30d26 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
   font-size: 16px;
   line-height: 24px;
+  font-weight: 700;
 }
 html[data-liverpool-theme] [data-pilot-hero-subtitle] {
   margin-top: -7px;

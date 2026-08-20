@@ -139,6 +139,18 @@ pwsh -File apps/desktop/scripts/generate-liverpool-icons.ps1
 
 底层系统资料见 [DeepSeek Harness 架构](docs/architecture.md)、[开发指南](docs/development.md)与[桌面架构](apps/desktop/README.md)。
 
+## 相关工作流
+
+Red Harness 沿用的是这些项目确立的 DSH 粉丝主题标准工作流与桌面打包路线：
+
+- [Pilot Harness](https://github.com/op7418/pilot-harness) —— 本项目 fork 并改造的 Electron 桌面壳与插件套件。
+- [dsh-endfield-ui](https://github.com/rison114514/dsh-endfield-ui) —— 以标准 `dsh.bundle` 插件 + 可选 Electron 壳发布的工业风粉丝主题；两阶段工作流（先做标准插件、桌面壳再消费 bundle）的范本。
+- [Catppuccin-dsh-theme](https://github.com/zhijun-dai/Catppuccin-dsh-theme) —— 纯主题插件，其组件级强调（消息气泡、工具调用行、代码标签、渐变 headline）与零侵入式拆除启发了利物浦强调层。
+- [dsh-oh-my-theme](https://github.com/zhxqc/dsh-oh-my-theme) —— 手写、无构建步骤的主题 + 文件工作台插件，支持多皮肤切换。
+- [deepseek-harness-desktop](https://github.com/ucas-liumk/deepseek-harness-desktop) —— Tauri + WebView 桌面打包路线，带每次启动生成的 API 凭据与原生发布矩阵。
+
+利物浦色板（官方红 `#C8102E`、白、金、绿与「安菲尔德之夜」深色）在 [docs/liverpool-palette.md](docs/liverpool-palette.md) 中统一记录。
+
 ## 上游、署名与商标说明
 
 Red Harness 是一个独立社区项目，派生自 MIT 许可的 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)，并采用 MIT 许可的 [Pilot Harness](https://github.com/op7418/pilot-harness) 桌面外壳与插件套件，后者本身的视觉语言又参考了 [CodePilot](https://github.com/op7418/CodePilot)。它不是 DeepSeek 官方产品，也不是利物浦足球俱乐部或任何足球组织的官方产品，未获得它们的背书或附属关系。“DeepSeek”“DeepSeek Harness”“CodePilot”“Liverpool”“Liverpool FC”与利物浦队徽归各自权利人所有。应用内利物鸟标识是受利物浦城市公共象征启发的原创简化剪影，并非官方队徽。

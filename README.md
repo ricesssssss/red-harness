@@ -139,6 +139,18 @@ pwsh -File apps/desktop/scripts/generate-liverpool-icons.ps1
 
 For the underlying system, read the [DeepSeek Harness architecture](docs/architecture.md), [development guide](docs/development.md), and [desktop architecture](apps/desktop/README.md).
 
+## Related projects
+
+Red Harness follows the community-standard DSH fan-theme workflow and desktop-packaging routes that these projects established:
+
+- [Pilot Harness](https://github.com/op7418/pilot-harness) — the Electron desktop shell and plugin suite this project forks and rethemes.
+- [dsh-endfield-ui](https://github.com/rison114514/dsh-endfield-ui) — an industrial fan theme shipped as a standard `dsh.bundle` plugin plus an optional Electron shell; the canonical two-stage workflow (standard plugin first, desktop shell consuming the bundle second).
+- [Catppuccin-dsh-theme](https://github.com/zhijun-dai/Catppuccin-dsh-theme) — a pure theme plugin whose component-level accents (message bubbles, tool-call rows, code tags, gradient headline) and zero-intrusion teardown inspire the Liverpool accent layer.
+- [dsh-oh-my-theme](https://github.com/zhxqc/dsh-oh-my-theme) — a hand-written, build-free theme + file-workbench plugin with multiple skins.
+- [deepseek-harness-desktop](https://github.com/ucas-liumk/deepseek-harness-desktop) — the Tauri + WebView desktop-packaging route with per-launch API credentials and a native release matrix.
+
+The Liverpool palette (official red `#C8102E`, white, gold, green, "Anfield night" darks) is documented once in [docs/liverpool-palette.md](docs/liverpool-palette.md).
+
 ## Upstream, attribution, and trademark notice
 
 Red Harness is an independent community project derived from the MIT-licensed [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) and from the MIT-licensed [Pilot Harness](https://github.com/op7418/pilot-harness) desktop shell and plugin suite, whose visual language was itself inspired by [CodePilot](https://github.com/op7418/CodePilot). It is not an official product of DeepSeek, of the Liverpool Football Club, or of any football organisation, and it is not endorsed by or affiliated with any of them. “DeepSeek”, “DeepSeek Harness”, “CodePilot”, “Liverpool”, “Liverpool FC”, and the Liverpool FC crest remain the property of their respective owners. The in-app Liver-bird mark is an original stylised silhouette inspired by Liverpool's public symbol, not the official club crest.
