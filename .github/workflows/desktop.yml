@@ -187,7 +187,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p release/plugins
-          pnpm --filter @deepseek-ai/dsh-client-ui-codepilot-theme pack --pack-destination release/plugins
+          pnpm --filter @deepseek-ai/dsh-client-ui-liverpool-theme pack --pack-destination release/plugins
           pnpm --filter @deepseek-ai/dsh-ui-worktree pack --pack-destination release/plugins
           pnpm --filter @deepseek-ai/dsh-ui-schedule-summary pack --pack-destination release/plugins
           pnpm --filter @deepseek-ai/dsh-session-log-export pack --pack-destination release/plugins
@@ -195,18 +195,18 @@ jobs:
       - name: Verify bundle installation and profile composition
         shell: bash
         run: |
-          export DSH_HOME="$RUNNER_TEMP/pilot-plugin-profile"
+          export DSH_HOME="$RUNNER_TEMP/red-plugin-profile"
           pnpm dsh plugin --profile web add "$GITHUB_WORKSPACE"/release/plugins/*.tgz
-          pnpm dsh --profile web --dump-config > "$RUNNER_TEMP/pilot-plugin-config.yml"
-          grep -q 'id: codepilot-theme' "$RUNNER_TEMP/pilot-plugin-config.yml"
-          grep -q 'id: pilot-worktree' "$RUNNER_TEMP/pilot-plugin-config.yml"
-          grep -q 'id: pilot-schedule-summary' "$RUNNER_TEMP/pilot-plugin-config.yml"
-          grep -q 'id: session-log-download' "$RUNNER_TEMP/pilot-plugin-config.yml"
+          pnpm dsh --profile web --dump-config > "$RUNNER_TEMP/red-plugin-config.yml"
+          grep -q 'id: liverpool-theme' "$RUNNER_TEMP/red-plugin-config.yml"
+          grep -q 'id: pilot-worktree' "$RUNNER_TEMP/red-plugin-config.yml"
+          grep -q 'id: pilot-schedule-summary' "$RUNNER_TEMP/red-plugin-config.yml"
+          grep -q 'id: session-log-download' "$RUNNER_TEMP/red-plugin-config.yml"
 
       - uses: actions/upload-artifact@v4
         if: ${{ (github.event_name == 'push' && github.ref == 'refs/heads/main') || github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v') }}
         with:
-          name: pilot-harness-plugins
+          name: red-harness-plugins
           path: release/plugins/*.tgz
           if-no-files-found: error
           retention-days: 7

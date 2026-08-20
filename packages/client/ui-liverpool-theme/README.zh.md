@@ -22,6 +22,10 @@ dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/re
 
 重启 Web profile，再用 `dsh --profile web --dump-config` 确认 `liverpool-theme`。执行 `dsh plugin --profile web remove @deepseek-ai/dsh-client-ui-liverpool-theme` 即可移除本包并恢复原始界面。
 
+### 离线构建 bundle
+
+发布流水线用 `pnpm --filter @deepseek-ai/dsh-client-ui-liverpool-theme pack` 打包本包。在无法完整执行 `pnpm install` 的机器上，`scripts/pack-theme-bundle.ps1` 可以直接从 `src/` 生成 `lib/index.js`、`lib/invariant.js` 与兼容 loader 的 `lib/client.js`（除 PowerShell 外无任何构建工具），再执行 `npm pack` 产出同样的 `deepseek-ai-dsh-client-ui-liverpool-theme-<版本>.tgz`。该兜底方案已端到端验证：`dsh plugin --profile web add <tgz>` 后执行 `dsh --profile web --dump-config` 会挂载 `id: liverpool-theme`。
+
 ## 模型体验
 
 无。这个浏览器端视觉主题不注册任何面向模型的上下文、工具、事件或请求内容。

@@ -22,6 +22,10 @@ dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/re
 
 Restart the Web profile, then confirm `liverpool-theme` with `dsh --profile web --dump-config`. Remove the package with `dsh plugin --profile web remove @deepseek-ai/dsh-client-ui-liverpool-theme` to restore the stock presentation.
 
+### Building the bundle offline
+
+The release pipeline packs this package with `pnpm --filter @deepseek-ai/dsh-client-ui-liverpool-theme pack`. On hosts where a full `pnpm install` of the workspace is not available, `scripts/pack-theme-bundle.ps1` emits `lib/index.js`, `lib/invariant.js`, and the loader-compatible `lib/client.js` directly from `src/` (no build tooling beyond PowerShell), then `npm pack` produces the same `deepseek-ai-dsh-client-ui-liverpool-theme-<version>.tgz`. This fallback was verified end-to-end: `dsh plugin --profile web add <tgz>` followed by `dsh --profile web --dump-config` mounts `id: liverpool-theme`.
+
 ## Model Experience
 
 None, as this browser-side visual theme registers no model-facing context, tool, event, or request content.
