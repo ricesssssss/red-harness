@@ -399,7 +399,7 @@ function installMenu(): void {
     {
       role: 'help',
       submenu: [
-        { label: 'Red Harness on GitHub', click: () => { void shell.openExternal('https://github.com/liverpool-harness/red-harness') } },
+        { label: 'Red Harness on GitHub', click: () => { void shell.openExternal('https://github.com/ricesssssss/red-harness') } },
       ],
     },
   ]

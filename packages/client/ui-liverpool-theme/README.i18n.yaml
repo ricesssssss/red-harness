@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write packages/client/ui-liverpool-theme/README.md
-README.md: bb5ccec1c6e6731ec18288ca77b51c3b0dbbe1ad
-README.zh.md: 9eeee9509b6ee90425804452bcafc96529706f38
+README.md: 64f35cefae511c6ceb56dd8f52d08a022582e146
+README.zh.md: 788ebaaf50032e74e1b474975054c6b3c240f37d

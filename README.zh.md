@@ -39,17 +39,17 @@ Red Harness 不替换 DeepSeek Harness 的 agent loop、Session 日志、工具�
 
 ## 快速开始
 
-<p align="center"><a href="https://github.com/liverpool-harness/red-harness/releases/latest"><strong>下载 Red Harness</strong></a></p>
+<p align="center"><a href="https://github.com/ricesssssss/red-harness/releases/latest"><strong>下载 Red Harness</strong></a></p>
 
-请从 [GitHub Releases](https://github.com/liverpool-harness/red-harness/releases/latest) 下载适合你系统的安装包：
+请从 [GitHub Releases](https://github.com/ricesssssss/red-harness/releases/latest) 下载适合你系统的安装包：
 
 | 平台 | 直接下载 | 安装方法与首次启动安全提示 |
 |---|---|---|
-| **macOS（Apple Silicon）** | [DMG 安装包](https://github.com/liverpool-harness/red-harness/releases/latest/download/Red-Harness-macOS-arm64.dmg)<br>[ZIP 应用](https://github.com/liverpool-harness/red-harness/releases/latest/download/Red-Harness-macOS-arm64.zip) | 打开 DMG，将 `red-harness.app` 拖入**应用程序**，然后正常启动。正式 Release 只有在 Developer ID 签名校验通过后才会发布。由于目前尚未启用 Apple 公证，Gatekeeper 首次仍可能阻止启动；此时进入**系统设置 → 隐私与安全性**，点击**仍要打开**，再确认**打开**即可。正式 Release 不需要执行 `xattr`，也不要关闭 Gatekeeper。如果 macOS 提示已签名应用已损坏，请删除应用、核对 Release 校验和并重新下载，不要绕过该警告。[Apple 安全说明](https://support.apple.com/102445)。 |
-| **Windows（x64）** | [EXE 安装程序](https://github.com/liverpool-harness/red-harness/releases/latest/download/Red-Harness-Windows-x64.exe) | 运行 EXE。如果 Microsoft Defender SmartScreen 显示**Windows 已保护你的电脑**，请先确认文件来自本 Release，再选择**更多信息 → 仍要运行**。不要全局关闭 SmartScreen。受管理的电脑可能不显示该选项，此时请联系管理员。[Microsoft SmartScreen 说明](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation)。 |
-| **Linux（x64）** | [AppImage](https://github.com/liverpool-harness/red-harness/releases/latest/download/Red-Harness-Linux-x86_64.AppImage)<br>[DEB](https://github.com/liverpool-harness/red-harness/releases/latest/download/Red-Harness-Linux-amd64.deb)<br>[RPM](https://github.com/liverpool-harness/red-harness/releases/latest/download/Red-Harness-Linux-x86_64.rpm) | DEB：<code>sudo apt install ./Red-Harness-Linux-amd64.deb</code><br>RPM：<code>sudo dnf install ./Red-Harness-Linux-x86_64.rpm</code><br>AppImage：执行 <code>chmod +x Red-Harness-Linux-x86_64.AppImage</code>，再执行 <code>./Red-Harness-Linux-x86_64.AppImage</code>。如果文件管理器阻止运行，在文件属性中启用**允许作为程序执行**。预览包尚未签名，因此只有确认来自官方 Release 后才应接受包管理器警告。 |
+| **macOS（Apple Silicon）** | [DMG 安装包](https://github.com/ricesssssss/red-harness/releases/latest/download/Red-Harness-macOS-arm64.dmg)<br>[ZIP 应用](https://github.com/ricesssssss/red-harness/releases/latest/download/Red-Harness-macOS-arm64.zip) | 打开 DMG，将 `red-harness.app` 拖入**应用程序**，然后正常启动。正式 Release 只有在 Developer ID 签名校验通过后才会发布。由于目前尚未启用 Apple 公证，Gatekeeper 首次仍可能阻止启动；此时进入**系统设置 → 隐私与安全性**，点击**仍要打开**，再确认**打开**即可。正式 Release 不需要执行 `xattr`，也不要关闭 Gatekeeper。如果 macOS 提示已签名应用已损坏，请删除应用、核对 Release 校验和并重新下载，不要绕过该警告。[Apple 安全说明](https://support.apple.com/102445)。 |
+| **Windows（x64）** | [EXE 安装程序](https://github.com/ricesssssss/red-harness/releases/latest/download/Red-Harness-Windows-x64.exe) | 运行 EXE。如果 Microsoft Defender SmartScreen 显示**Windows 已保护你的电脑**，请先确认文件来自本 Release，再选择**更多信息 → 仍要运行**。不要全局关闭 SmartScreen。受管理的电脑可能不显示该选项，此时请联系管理员。[Microsoft SmartScreen 说明](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation)。 |
+| **Linux（x64）** | [AppImage](https://github.com/ricesssssss/red-harness/releases/latest/download/Red-Harness-Linux-x86_64.AppImage)<br>[DEB](https://github.com/ricesssssss/red-harness/releases/latest/download/Red-Harness-Linux-amd64.deb)<br>[RPM](https://github.com/ricesssssss/red-harness/releases/latest/download/Red-Harness-Linux-x86_64.rpm) | DEB：<code>sudo apt install ./Red-Harness-Linux-amd64.deb</code><br>RPM：<code>sudo dnf install ./Red-Harness-Linux-x86_64.rpm</code><br>AppImage：执行 <code>chmod +x Red-Harness-Linux-x86_64.AppImage</code>，再执行 <code>./Red-Harness-Linux-x86_64.AppImage</code>。如果文件管理器阻止运行，在文件属性中启用**允许作为程序执行**。预览包尚未签名，因此只有确认来自官方 Release 后才应接受包管理器警告。 |
 
-上表指向提供给普通用户的正式 Release，不是仅保留七天的 Actions 预览产物。正式 macOS 文件必须通过 Developer ID 校验才能发布；在尚未公证期间，预期只需在系统设置中点击一次**仍要打开**。Actions 中的 macOS 预览产物仅使用临时签名供 CI 验证，不属于普通安装路径。以后启用 Apple 公证后，正常情况下将不再需要**仍要打开**，届时必须随发布流水线同步更新本指引。Windows 与 Linux 预览安装包仍未签名。只有对从本仓库 [GitHub 官方 Release](https://github.com/liverpool-harness/red-harness/releases/latest)下载的文件才应覆盖操作系统警告；不要全局关闭平台安全功能。
+上表指向提供给普通用户的正式 Release，不是仅保留七天的 Actions 预览产物。正式 macOS 文件必须通过 Developer ID 校验才能发布；在尚未公证期间，预期只需在系统设置中点击一次**仍要打开**。Actions 中的 macOS 预览产物仅使用临时签名供 CI 验证，不属于普通安装路径。以后启用 Apple 公证后，正常情况下将不再需要**仍要打开**，届时必须随发布流水线同步更新本指引。Windows 与 Linux 预览安装包仍未签名。只有对从本仓库 [GitHub 官方 Release](https://github.com/ricesssssss/red-harness/releases/latest)下载的文件才应覆盖操作系统警告；不要全局关闭平台安全功能。
 
 安装后打开 Red Harness，选择工作区，再前往**设置 → 服务商**连接服务商，并选择它提供的模型。桌面客户端无需另外安装 DeepSeek Harness。源码启动和打包说明放在[开发](#development)部分，不再占用普通用户的安装流程。
 
@@ -73,7 +73,7 @@ Red Harness 不替换 DeepSeek Harness 的 agent loop、Session 日志、工具�
 ### 利物浦主题
 
 ~~~sh
-dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/releases/latest/download/deepseek-ai-dsh-client-ui-liverpool-theme-0.1.0-rc.1.tgz
+dsh plugin --profile web add https://github.com/ricesssssss/red-harness/releases/latest/download/deepseek-ai-dsh-client-ui-liverpool-theme-0.1.0-rc.1.tgz
 ~~~
 
 应用 Red Harness 视觉系统、利物浦色板与利物鸟产品图标。移除插件后会恢复 Harness 原始界面。详见[主题说明](packages/client/ui-liverpool-theme/README.md)。
@@ -81,7 +81,7 @@ dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/re
 ### 文件侧栏
 
 ~~~sh
-dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/releases/latest/download/deepseek-ai-dsh-ui-worktree-0.1.0-rc.5.tgz
+dsh plugin --profile web add https://github.com/ricesssssss/red-harness/releases/latest/download/deepseek-ai-dsh-ui-worktree-0.1.0-rc.5.tgz
 ~~~
 
 增加限制在工作区内的右侧文件栏、文件数、分支摘要、条目操作与 <code>@路径</code> 插入。详见[文件插件说明](packages/workspace/ui-worktree/README.md)。
@@ -89,7 +89,7 @@ dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/re
 ### 提醒摘要
 
 ~~~sh
-dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/releases/latest/download/deepseek-ai-dsh-ui-schedule-summary-0.1.0-rc.5.tgz
+dsh plugin --profile web add https://github.com/ricesssssss/red-harness/releases/latest/download/deepseek-ai-dsh-ui-schedule-summary-0.1.0-rc.5.tgz
 ~~~
 
 在 Session 悬浮详情中增加活动提醒元数据，上游 Schedule 插件仍然是提醒状态权威。详见[提醒插件说明](packages/schedule/ui-schedule-summary/README.md)。
@@ -97,7 +97,7 @@ dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/re
 ### Session 日志导出
 
 ~~~sh
-dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/releases/latest/download/deepseek-ai-dsh-session-log-export-0.1.0-rc.7.tgz
+dsh plugin --profile web add https://github.com/ricesssssss/red-harness/releases/latest/download/deepseek-ai-dsh-session-log-export-0.1.0-rc.7.tgz
 ~~~
 
 在**轨迹**工具栏和 <code>/export</code> 命令中增加单 Session ZIP 导出。详见[导出插件说明](packages/session-query/session-log-export/README.md)。
@@ -115,7 +115,7 @@ dsh plugin --profile web remove @deepseek-ai/dsh-ui-worktree
 ## 开发
 
 ~~~sh
-git clone https://github.com/liverpool-harness/red-harness.git
+git clone https://github.com/ricesssssss/red-harness.git
 cd red-harness
 pnpm install
 pnpm run desktop:dev

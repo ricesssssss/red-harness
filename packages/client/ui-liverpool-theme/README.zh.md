@@ -17,7 +17,7 @@
 把预构建 bundle 安装到本地 DeepSeek Harness Web profile：
 
 ```sh
-dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/releases/latest/download/deepseek-ai-dsh-client-ui-liverpool-theme-0.1.0-rc.1.tgz
+dsh plugin --profile web add https://github.com/ricesssssss/red-harness/releases/latest/download/deepseek-ai-dsh-client-ui-liverpool-theme-0.1.0-rc.1.tgz
 ```
 
 重启 Web profile，再用 `dsh --profile web --dump-config` 确认 `liverpool-theme`。执行 `dsh plugin --profile web remove @deepseek-ai/dsh-client-ui-liverpool-theme` 即可移除本包并恢复原始界面。

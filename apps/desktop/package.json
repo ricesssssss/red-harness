@@ -7,18 +7,18 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/liverpool-harness/red-harness.git",
+    "url": "git+https://github.com/ricesssssss/red-harness.git",
     "directory": "apps/desktop"
   },
-  "homepage": "https://github.com/liverpool-harness/red-harness#readme",
+  "homepage": "https://github.com/ricesssssss/red-harness#readme",
   "bugs": {
-    "url": "https://github.com/liverpool-harness/red-harness/issues"
+    "url": "https://github.com/ricesssssss/red-harness/issues"
   },
   "type": "module",
   "main": "dist/main.cjs",
   "author": {
     "name": "Red Harness Contributors",
-    "email": "liverpool-harness@users.noreply.github.com"
+    "email": "ricesssssss@users.noreply.github.com"
   },
   "files": [
     "dist"

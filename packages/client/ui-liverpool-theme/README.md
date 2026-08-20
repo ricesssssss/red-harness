@@ -17,7 +17,7 @@ The plugin also owns the Red Harness Liver-bird product mark used by the empty c
 Install the prebuilt bundle into a local DeepSeek Harness Web profile:
 
 ```sh
-dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/releases/latest/download/deepseek-ai-dsh-client-ui-liverpool-theme-0.1.0-rc.1.tgz
+dsh plugin --profile web add https://github.com/ricesssssss/red-harness/releases/latest/download/deepseek-ai-dsh-client-ui-liverpool-theme-0.1.0-rc.1.tgz
 ```
 
 Restart the Web profile, then confirm `liverpool-theme` with `dsh --profile web --dump-config`. Remove the package with `dsh plugin --profile web remove @deepseek-ai/dsh-client-ui-liverpool-theme` to restore the stock presentation.

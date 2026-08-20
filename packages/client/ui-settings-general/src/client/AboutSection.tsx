@@ -109,7 +109,7 @@ export function AboutSection({ t }: AboutSectionProps): ReactNode {
           <Button
             variant="outline"
             size="sm"
-            onClick={() => { window.open('https://github.com/liverpool-harness/red-harness', '_blank', 'noopener,noreferrer') }}
+            onClick={() => { window.open('https://github.com/ricesssssss/red-harness', '_blank', 'noopener,noreferrer') }}
           >
             <CodePilotIcon name="external" size={15} />
             GitHub

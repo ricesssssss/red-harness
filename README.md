@@ -39,17 +39,17 @@ Red Harness does not replace the DeepSeek Harness agent loop, Session log, tool 
 
 ## Quick Start
 
-<p align="center"><a href="https://github.com/liverpool-harness/red-harness/releases/latest"><strong>Download Red Harness</strong></a></p>
+<p align="center"><a href="https://github.com/ricesssssss/red-harness/releases/latest"><strong>Download Red Harness</strong></a></p>
 
-Download the installer for your system from [GitHub Releases](https://github.com/liverpool-harness/red-harness/releases/latest):
+Download the installer for your system from [GitHub Releases](https://github.com/ricesssssss/red-harness/releases/latest):
 
 | Platform | Download | Install and handle the security prompt |
 |---|---|---|
-| **macOS (Apple Silicon)** | [DMG installer](https://github.com/liverpool-harness/red-harness/releases/latest/download/Red-Harness-macOS-arm64.dmg)<br>[ZIP app](https://github.com/liverpool-harness/red-harness/releases/latest/download/Red-Harness-macOS-arm64.zip) | Open the DMG, drag `red-harness.app` into **Applications**, and launch it normally. A formal Release is published only after its Developer ID signature has been verified. Because notarization is not enabled yet, Gatekeeper may still block the first launch; in that case open **System Settings → Privacy & Security**, click **Open Anyway**, then confirm **Open**. Do not run `xattr` or disable Gatekeeper for a formal Release. If macOS reports that the signed app is damaged, delete it, verify the Release checksum, and download it again instead of bypassing the warning. [Apple's security instructions](https://support.apple.com/102445). |
-| **Windows (x64)** | [EXE installer](https://github.com/liverpool-harness/red-harness/releases/latest/download/Red-Harness-Windows-x64.exe) | Run the EXE. If Microsoft Defender SmartScreen says **Windows protected your PC**, first confirm that the file came from this Release, then choose **More info → Run anyway**. Do not disable SmartScreen globally. A managed computer may hide this option; contact its administrator instead. [Microsoft's SmartScreen explanation](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation). |
-| **Linux (x64)** | [AppImage](https://github.com/liverpool-harness/red-harness/releases/latest/download/Red-Harness-Linux-x86_64.AppImage)<br>[DEB](https://github.com/liverpool-harness/red-harness/releases/latest/download/Red-Harness-Linux-amd64.deb)<br>[RPM](https://github.com/liverpool-harness/red-harness/releases/latest/download/Red-Harness-Linux-x86_64.rpm) | DEB: <code>sudo apt install ./Red-Harness-Linux-amd64.deb</code><br>RPM: <code>sudo dnf install ./Red-Harness-Linux-x86_64.rpm</code><br>AppImage: <code>chmod +x Red-Harness-Linux-x86_64.AppImage</code>, then <code>./Red-Harness-Linux-x86_64.AppImage</code>. If the file manager blocks execution, enable **Allow executing file as program** in file properties. The preview packages are unsigned, so only accept a package-manager warning after confirming the official Release source. |
+| **macOS (Apple Silicon)** | [DMG installer](https://github.com/ricesssssss/red-harness/releases/latest/download/Red-Harness-macOS-arm64.dmg)<br>[ZIP app](https://github.com/ricesssssss/red-harness/releases/latest/download/Red-Harness-macOS-arm64.zip) | Open the DMG, drag `red-harness.app` into **Applications**, and launch it normally. A formal Release is published only after its Developer ID signature has been verified. Because notarization is not enabled yet, Gatekeeper may still block the first launch; in that case open **System Settings → Privacy & Security**, click **Open Anyway**, then confirm **Open**. Do not run `xattr` or disable Gatekeeper for a formal Release. If macOS reports that the signed app is damaged, delete it, verify the Release checksum, and download it again instead of bypassing the warning. [Apple's security instructions](https://support.apple.com/102445). |
+| **Windows (x64)** | [EXE installer](https://github.com/ricesssssss/red-harness/releases/latest/download/Red-Harness-Windows-x64.exe) | Run the EXE. If Microsoft Defender SmartScreen says **Windows protected your PC**, first confirm that the file came from this Release, then choose **More info → Run anyway**. Do not disable SmartScreen globally. A managed computer may hide this option; contact its administrator instead. [Microsoft's SmartScreen explanation](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation). |
+| **Linux (x64)** | [AppImage](https://github.com/ricesssssss/red-harness/releases/latest/download/Red-Harness-Linux-x86_64.AppImage)<br>[DEB](https://github.com/ricesssssss/red-harness/releases/latest/download/Red-Harness-Linux-amd64.deb)<br>[RPM](https://github.com/ricesssssss/red-harness/releases/latest/download/Red-Harness-Linux-x86_64.rpm) | DEB: <code>sudo apt install ./Red-Harness-Linux-amd64.deb</code><br>RPM: <code>sudo dnf install ./Red-Harness-Linux-x86_64.rpm</code><br>AppImage: <code>chmod +x Red-Harness-Linux-x86_64.AppImage</code>, then <code>./Red-Harness-Linux-x86_64.AppImage</code>. If the file manager blocks execution, enable **Allow executing file as program** in file properties. The preview packages are unsigned, so only accept a package-manager warning after confirming the official Release source. |
 
-The table links to formal end-user Releases, not the seven-day Actions preview artifacts. Formal macOS files must pass Developer ID verification before publication; while they remain unnotarized, the only expected extra step is **Open Anyway** in System Settings. Preview macOS artifacts are ad-hoc signed for CI verification and are not the normal installation path. Once notarization is enabled, the **Open Anyway** step should normally disappear and this guide must be updated with the release pipeline. Windows and Linux preview installers remain unsigned. Only override an operating-system warning for files downloaded from this repository's [official GitHub Release](https://github.com/liverpool-harness/red-harness/releases/latest); do not turn off platform security globally.
+The table links to formal end-user Releases, not the seven-day Actions preview artifacts. Formal macOS files must pass Developer ID verification before publication; while they remain unnotarized, the only expected extra step is **Open Anyway** in System Settings. Preview macOS artifacts are ad-hoc signed for CI verification and are not the normal installation path. Once notarization is enabled, the **Open Anyway** step should normally disappear and this guide must be updated with the release pipeline. Windows and Linux preview installers remain unsigned. Only override an operating-system warning for files downloaded from this repository's [official GitHub Release](https://github.com/ricesssssss/red-harness/releases/latest); do not turn off platform security globally.
 
 After installation, open Red Harness, select a Workspace, then go to **Settings → Providers** to connect a provider and choose one of its available models. No separate DeepSeek Harness installation is required for the desktop app. Source setup and packaging instructions live in [Development](#development), not in the user installation path.
 
@@ -73,7 +73,7 @@ The desktop client already includes every plugin below. If you use a local DeepS
 ### Liverpool theme
 
 ~~~sh
-dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/releases/latest/download/deepseek-ai-dsh-client-ui-liverpool-theme-0.1.0-rc.1.tgz
+dsh plugin --profile web add https://github.com/ricesssssss/red-harness/releases/latest/download/deepseek-ai-dsh-client-ui-liverpool-theme-0.1.0-rc.1.tgz
 ~~~
 
 Applies the Red Harness visual system, the Liverpool palette, and the Liver-bird product mark. Removing the plugin restores the stock Harness presentation. See [theme details](packages/client/ui-liverpool-theme/README.md).
@@ -81,7 +81,7 @@ Applies the Red Harness visual system, the Liverpool palette, and the Liver-bird
 ### Files sidebar
 
 ~~~sh
-dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/releases/latest/download/deepseek-ai-dsh-ui-worktree-0.1.0-rc.5.tgz
+dsh plugin --profile web add https://github.com/ricesssssss/red-harness/releases/latest/download/deepseek-ai-dsh-ui-worktree-0.1.0-rc.5.tgz
 ~~~
 
 Adds the Workspace-confined right file sidebar, file count, branch summary, row actions, and <code>@path</code> insertion. See [Files plugin details](packages/workspace/ui-worktree/README.md).
@@ -89,7 +89,7 @@ Adds the Workspace-confined right file sidebar, file count, branch summary, row 
 ### Reminder summary
 
 ~~~sh
-dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/releases/latest/download/deepseek-ai-dsh-ui-schedule-summary-0.1.0-rc.5.tgz
+dsh plugin --profile web add https://github.com/ricesssssss/red-harness/releases/latest/download/deepseek-ai-dsh-ui-schedule-summary-0.1.0-rc.5.tgz
 ~~~
 
 Adds active-reminder metadata to Session hover details while the upstream Schedule plugin remains the reminder authority. See [reminder plugin details](packages/schedule/ui-schedule-summary/README.md).
@@ -97,7 +97,7 @@ Adds active-reminder metadata to Session hover details while the upstream Schedu
 ### Session-log export
 
 ~~~sh
-dsh plugin --profile web add https://github.com/liverpool-harness/red-harness/releases/latest/download/deepseek-ai-dsh-session-log-export-0.1.0-rc.7.tgz
+dsh plugin --profile web add https://github.com/ricesssssss/red-harness/releases/latest/download/deepseek-ai-dsh-session-log-export-0.1.0-rc.7.tgz
 ~~~
 
 Adds per-Session ZIP export to the **Trajectory** toolbar and the <code>/export</code> command. See [export plugin details](packages/session-query/session-log-export/README.md).
@@ -115,7 +115,7 @@ dsh plugin --profile web remove @deepseek-ai/dsh-ui-worktree
 ## Development
 
 ~~~sh
-git clone https://github.com/liverpool-harness/red-harness.git
+git clone https://github.com/ricesssssss/red-harness.git
 cd red-harness
 pnpm install
 pnpm run desktop:dev

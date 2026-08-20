@@ -5,7 +5,7 @@
   "publishConfig": { "access": "public" },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/liverpool-harness/red-harness.git",
+    "url": "git+https://github.com/ricesssssss/red-harness.git",
     "directory": "packages/workspace/ui-worktree"
   },
   "type": "module",
