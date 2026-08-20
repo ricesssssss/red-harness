@@ -86,6 +86,7 @@
     { "path": "./packages/client/ui-user-questions" },
     { "path": "./packages/client/ui-trajectory" },
     { "path": "./packages/client/ui-codepilot-theme/tsconfig.client.json" },
+    { "path": "./packages/client/ui-liverpool-theme/tsconfig.client.json" },
     { "path": "./packages/session-query/session-log-export" },
     { "path": "./packages/workspace/ui-worktree/tsconfig.client.json" },
     { "path": "./packages/schedule/ui-schedule-summary/tsconfig.client.json" },

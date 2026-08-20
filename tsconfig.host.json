@@ -157,6 +157,7 @@
     { "path": "./packages/workspace/ui-worktree/tsconfig.host.json" },
     { "path": "./packages/client/ui-model-selection/tsconfig.host.json" },
     { "path": "./packages/client/ui-codepilot-theme/tsconfig.host.json" },
+    { "path": "./packages/client/ui-liverpool-theme/tsconfig.host.json" },
     { "path": "./packages/session/session-title" },
     { "path": "./packages/session/session-title-llm" },
     { "path": "./packages/session/session-title-first-prompt-llm" },
